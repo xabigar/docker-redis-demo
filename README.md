@@ -1,14 +1,4 @@
-# Demo en clase: una imagen, dos contenedores (Redis)
 
-Acompaña a las diapositivas «Ejemplos reales de imágenes», «Docker Hub» y «Los comandos básicos».
-Duración: unos 10 minutos. Funciona igual en macOS, Linux y Windows (PowerShell o CMD).
-
-**Antes de empezar:** Docker Desktop abierto y en marcha (`docker version` debe mostrar *Client* y *Server*).
-Conviene hacer el `docker pull` antes de clase: la imagen pesa unos 50 MB.
-
-**Qué se ve:** de la imagen `redis:8` salen dos contenedores, `cache1` y `cache2`; cada uno guarda sus propios datos.
-
----
 
 ## 1. Descargar la imagen — `docker pull`
 
